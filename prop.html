@@ -1,0 +1,95 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Sample replay · Prop book replay</title><style>:root{color-scheme:light;--ink:#132e33;--muted:#506267;--blue:#3d566d;--accent:#04745e;--warm:#984c19;--line:#d8e1df;--wash:#ecf5f1}
+*{box-sizing:border-box}
+body{margin:0;background:#e3ebe8;color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+article{width:min(100%,880px);margin:28px auto;background:white;padding:4.5%;padding:min(4.5%,48px);box-shadow:0 5px 20px #10332809}
+header,footer{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+header{border-bottom:2px solid var(--ink);padding-bottom:10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+header b{color:var(--accent)}
+footer{margin:24px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.08;letter-spacing:-.04em;margin:26px 0 8px;overflow-wrap:anywhere}
+h2{font-size:20px;line-height:1.2;margin:26px 0 10px;letter-spacing:-.02em}
+p+p{margin-top:9px}
+.lede{color:var(--muted);font-size:16px}
+.note{color:var(--muted);font-size:13px;margin-top:9px}
+aside{margin:22px 0 16px;padding:22px;background:var(--ink);color:white;border-radius:6px}
+aside span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#a1edde;font-weight:600}
+aside h2{margin:10px 0 14px;font-size:clamp(26px,4vw,35px);font-weight:600}
+aside p{color:#dbedeb}
+figure{margin:18px 0}
+.bar{display:flex;margin:12px 0;align-items:center;gap:10px;font-size:.9em}
+.bar strong{min-width:55px;text-align:right}
+.bar label{min-width:64px}
+.track{background:#e4eeeb;flex:1;height:16px}
+.track div{background:var(--blue);height:100%}
+.bar:last-child .track div{background:var(--accent)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.grid div{background:var(--wash);padding:14px;font-size:13px}
+.grid b{display:block;font-size:22px;color:var(--accent);letter-spacing:-.02em}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{text-align:right;padding:7px 6px;vertical-align:top;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+th{font-size:.9em;color:var(--muted);font-weight:600}
+.terms td{padding-block:5px;width:30%}
+.terms td:first-child{width:40%}
+.alert{padding:12px 16px;background:#fff6eb;color:var(--warm);margin-top:16px;border-left:3px solid currentColor}
+@media(max-width:560px){article{margin:0 0 12px;padding:20px}body{font-size:14px}td,th{padding:6px 4px;font-size:12px}header,footer{font-size:10px;gap:6px;flex-wrap:wrap}.grid{gap:8px}.grid div{padding:10px}.grid b{font-size:18px}.alert{font-size:13px}aside{padding:16px}}
+@page{size:auto;margin:13mm}
+@media print{
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  body{font-size:10pt;line-height:1.35;background:white}
+  article{padding:0;margin:0;width:100%;box-shadow:none;break-before:page}
+  article:first-child{break-before:auto}
+  header,footer,aside span{font-size:8pt}
+  h1{font-size:21pt;margin:14pt 0 4pt}
+  h2{font-size:13pt;margin:15pt 0 4pt}
+  aside{margin:10pt 0;padding:13pt}
+  aside h2{font-size:19pt;margin:6pt 0}
+  .lede{font-size:10pt}
+  .note,.grid div{font-size:9pt}
+  .grid b{font-size:14pt}
+  .bar{margin:6pt 0}
+  .alert,.grid div{padding:7pt}
+  .alert,.grid,figure,footer{margin:10pt 0 0}
+  .scroll{overflow:visible}
+  table{font-size:9pt}
+  td,th,.terms td{padding:3.1pt}
+  .terms td{width:31%}
+  p,tr,aside,.grid{break-inside:avoid}
+}
+</style></head>
+    <body><article><header><b>Prop book replay</b> Synthetic history &nbsp; / &nbsp; 01 of 03</header>
+    <h1>Sample replay</h1>
+    <p class="lede">2 × A with and without 1 × B &nbsp; / &nbsp; 90 sessions &nbsp; / &nbsp; 5,000 paired paths</p>
+    <aside><span>How much did the extra account change?</span>
+    <h2>Adding B put 7 more paths above zero.</h2>
+    <p>B paid out in 2,014 paths. In 2,006 of those, A also paid. B was the only source of cash in 8 paths. A payout can still fall short of the combined fees.</p></aside>
+    <h2>Share of paths ending above zero</h2>
+    <figure><div class="bar"><label>A only</label><div class="track"><div style="width:42.60%"></div></div><strong>42.60%</strong></div><div class="bar"><label>A + B</label><div class="track"><div style="width:42.74%"></div></div><strong>42.74%</strong></div></figure>
+    <p>The share changed by <b>+0.14 percentage points</b>. Each account stops separately after its first withdrawal or breach.</p>
+    <h2>What reached the trader</h2><div class="scroll"><table class=""><thead><tr><th scope='col'>Cash through first payout</th><th scope='col'>A only</th><th scope='col'>A + B</th><th scope='col'>B alone</th></tr></thead><tbody><tr><td>Starting fees</td><td>$250.00</td><td>$425.00</td><td>$175.00</td></tr><tr><td>Mean fees incl. activation</td><td>$250.00</td><td>$451.91</td><td>$201.91</td></tr><tr><td>Mean cash received</td><td>$1,196.82</td><td>$1,639.62</td><td>$442.80</td></tr><tr><td>Mean net</td><td>$946.82</td><td>$1,187.71</td><td>$240.89</td></tr><tr><td>Median net</td><td>−$250.00</td><td>−$425.00</td><td>−$175.00</td></tr><tr><td>10th percentile net</td><td>−$250.00</td><td>−$474.00</td><td>−$224.00</td></tr><tr><td>Fees covered or better</td><td>42.60%</td><td>42.74%</td><td>40.28%</td></tr></tbody></table></div>
+    <p class="note">Net equals cash after the payout split less entry and activation fees. Any remaining account balance has zero cash value here. B alone is the incremental change in dollars. Its percentiles cannot be added to A’s.</p>
+    <p class="alert">Check the median alongside the mean. A few large withdrawals can raise the average even when many paths lose the fees. This replay measures the supplied sessions under simplified rules and cannot establish future profitability.</p><footer><span>Modeled scenarios only &nbsp; · &nbsp; USD &nbsp; · &nbsp; v1.0</span><span>History &nbsp; f2ab302792f2</span></footer></article><article><header><b>Prop book replay</b> Synthetic history &nbsp; / &nbsp; 02 of 03</header>
+    <h1>Where cash gets lost</h1>
+    <p class="lede">Each A copy shares the same positions and outcomes. B changes the rules or scale applied to those same sessions.</p>
+    <h2>Evaluation to first payout</h2><div class="scroll"><table class=""><thead><tr><th scope='col'>Share of all paths</th><th scope='col'>One A</th><th scope='col'>One B</th></tr></thead><tbody><tr><td>Passed evaluation</td><td>57.40%</td><td>54.92%</td></tr><tr><td>Breached during evaluation</td><td>42.60%</td><td>45.08%</td></tr><tr><td>Breached after funding</td><td>14.80%</td><td>14.64%</td></tr><tr><td>Still in evaluation at cutoff</td><td>0.00%</td><td>0.00%</td></tr><tr><td>Funded, unpaid at cutoff</td><td>0.00%</td><td>0.00%</td></tr><tr><td>First payout received</td><td>42.60%</td><td>40.28%</td></tr></tbody></table></div>
+    <p class="note">Passes include funded breaches and payouts. The five rows after passes describe mutually exclusive outcomes. Percentages use all 5,000 paths.</p>
+    <h2>How sensitive is the result?</h2><div class="scroll"><table class=""><thead><tr><th scope='col'>Replay</th><th scope='col'>Paths</th><th scope='col'>A > 0</th><th scope='col'>A + B > 0</th><th scope='col'>Change</th><th scope='col'>B mean net</th></tr></thead><tbody><tr><td>Shared blocks</td><td>5,000</td><td>42.60%</td><td>42.74%</td><td>+0.14 pp</td><td>$240.89</td></tr><tr><td>Added costs</td><td>5,000</td><td>39.16%</td><td>39.34%</td><td>+0.18 pp</td><td>$201.54</td></tr><tr><td>Closes only</td><td>5,000</td><td>48.54%</td><td>48.66%</td><td>+0.12 pp</td><td>$292.01</td></tr><tr><td>Original order</td><td>151</td><td>63.58%</td><td>63.58%</td><td>+0.00 pp</td><td>$536.88</td></tr></tbody></table></div>
+    <p class="note"><b>Added costs</b> subtract $10.00 per active day from the close and low before scaling on each account. <b>Closes only</b> ignores actual intraday lows as a diagnostic. This changed the combined positive flag in 296 paired paths.</p>
+    <p class="note"><b>Original order</b> tests every complete 90-session window of the input. These windows can overlap heavily. They reuse the same history as the simulations and offer no out-of-sample confirmation.</p>
+    <h2>What if B’s entry price changes?</h2><div class="scroll"><table class=""><thead><tr><th scope='col'>B entry fee</th><th scope='col'>B mean net</th><th scope='col'>A + B > 0</th><th scope='col'>Turned positive</th><th scope='col'>Lost positive</th></tr></thead><tbody><tr><td>$0.00</td><td>$415.89</td><td>42.76%</td><td>8</td><td>0</td></tr><tr><td>$87.50</td><td>$328.39</td><td>42.74%</td><td>7</td><td>0</td></tr><tr><td>$175.00</td><td>$240.89</td><td>42.74%</td><td>7</td><td>0</td></tr><tr><td>$262.50</td><td>$153.39</td><td>42.74%</td><td>7</td><td>0</td></tr></tbody></table></div>
+    <p class="note">B’s average cash after activation would cover an entry fee of $415.89. Activation stays at $49.00. Counts compare with A alone. “Lost positive” counts previously positive outcomes ending at or below zero.</p>
+    <p class="alert">Check which losses come from evaluation or funded breaches before interpreting the fee table. If the receipt or rule sheet includes repeat charges, the model understates costs. Recheck the daily lows whenever the closes-only result differs materially.</p><footer><span>Modeled scenarios only &nbsp; · &nbsp; USD &nbsp; · &nbsp; v1.0</span><span>History &nbsp; f2ab302792f2</span></footer></article><article><header><b>Prop book replay</b> Synthetic history &nbsp; / &nbsp; 03 of 03</header>
+    <h1>What the replay assumes</h1>
+    <p class="lede">240 sessions · 195 active · 2025-01-02 to 2025-12-03</p>
+    <h2>Inputs to verify against the current agreement</h2><div class="scroll"><table class="terms"><thead><tr><th scope='col'>Account terms</th><th scope='col'>A · each copy</th><th scope='col'>B · one additional</th></tr></thead><tbody><tr><td>Entry fee</td><td>$125.00</td><td>$175.00</td></tr><tr><td>Activation fee</td><td>$0.00</td><td>$49.00</td></tr><tr><td>Evaluation target</td><td>$3,000.00</td><td>$3,000.00</td></tr><tr><td>Minimum evaluation days</td><td>3</td><td>2</td></tr><tr><td>Loss allowance</td><td>$2,000.00</td><td>$2,000.00</td></tr><tr><td>Loss floor</td><td>EOD trailing · stops at initial equity</td><td>EOD trailing · no ceiling</td></tr><tr><td>Hard daily loss</td><td>Off</td><td>Off</td></tr><tr><td>Minimum funded days</td><td>5</td><td>5</td></tr><tr><td>Required qualifying days</td><td>5</td><td>5</td></tr><tr><td>Qualifying profit</td><td>$150.00</td><td>$100.00</td></tr><tr><td>Retained profit</td><td>$0.00</td><td>$300.00</td></tr><tr><td>Minimum withdrawal</td><td>$500.00</td><td>$400.00</td></tr><tr><td>Withdrawal cap</td><td>$2,000.00</td><td>$2,000.00</td></tr><tr><td>Trader share</td><td>90%</td><td>80%</td></tr><tr><td>Linear P&L scale</td><td>100%</td><td>100%</td></tr></tbody></table></div>
+    <h2>How a path plays out</h2>
+    <p>Each fresh account starts at zero relative equity. Its session low can end the attempt before any closing profit counts. Touching either the loss floor or hard daily loss limit ends the account. A trailing floor follows the highest end-of-day equity less the allowance, subject to any ceiling shown above.</p>
+    <p>Passing at the close charges activation immediately and resets the account and counts. Funding begins the next session. Once both active-day requirements are met, the first eligible active close pays profit above the buffer up to the cap, subject to the minimum, then applies the split. Qualifying days need not be consecutive.</p>
+    <h2>Limits of this evidence</h2>
+    <p>We drew contiguous 5-session blocks with replacement from 236 possible starts. Each path uses the same blocks for A and B. Repetition can miss long losing streaks and market changes. 5,000 draws still represent just 240 original sessions.</p>
+    <p class="note">Assumes flat positions overnight, linear scaling, fixed per-phase risk rules, immediate payment and full historical coverage. Excludes intraday trailing highs, consistency restrictions, style changes, denials, recurring fees, resets, tax and further payouts. No firm terms were verified. Check copying restrictions too. For scenario analysis only.</p><footer><span>Modeled scenarios only &nbsp; · &nbsp; USD &nbsp; · &nbsp; v1.0</span><span>History &nbsp; f2ab302792f2</span></footer></article></body></html>

@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Covered Call Ledger</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"><style>
+*{box-sizing:border-box}body{margin:0;color:#19271f;background:#efece2;font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{background:#fffcf6;max-width:1030px;margin:3vw auto;padding:clamp(20px,6vw,68px)}
+header,footer,.line{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 18px}
+header{padding-bottom:18px;border-bottom:3px solid;font-size:.91rem}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;line-height:1.06}
+h1{font-size:clamp(34px,6vw,74px);max-width:21ch;margin:40px 0 24px;overflow-wrap:anywhere}
+h2{font-size:clamp(27px,4vw,39px);margin:42px 0 16px}
+p{max-width:73ch;margin:.7em 0}small,footer{color:#5f6156;font-size:.86rem}
+.lead{font-size:1.17rem;line-height:1.45}
+.line{padding:10px 0;border-bottom:1px solid #dad9ca}
+.line b{flex:1;min-width:118px;text-align:right;overflow-wrap:anywhere;font-size:1.12em}
+.line span{flex:2;min-width:140px}
+.track{flex:3;display:flex;justify-content:center;min-width:122px;height:14px}
+.track i{width:50%;display:flex;align-items:center}
+.track i:first-child{border-right:1px solid #8e8d7f;justify-content:flex-end}
+.track em{display:block;height:11px;background:#1b7355;print-color-adjust:exact}
+.track i:first-child em{background:#ca5233}
+.total{font-size:1.22em;font-weight:700;border:0}
+.check{background:#dfeee3;padding:18px 22px;margin:16px 0;overflow-wrap:anywhere}
+.warn{background:#f7e0ce}
+.scroll{overflow:auto;max-width:100%}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:.93rem}
+th,td{text-align:right;border-bottom:1px solid #dedcd2;padding:10px 8px}
+th{font-size:.87rem;color:#425143}
+td:first-child,th:first-child{text-align:left;padding-left:0}
+footer{margin-top:44px;padding-top:14px;border-top:2px solid}
+@media(max-width:610px){.track{display:none}main{margin:0}header{font-size:.8rem}}
+@media print{body{font-size:10.5pt;background:white}main{padding:0;margin:0}h1{font-size:31pt;margin:15pt 0}h2{font-size:19pt;margin:18pt 0 7pt;break-after:avoid}p,td,.check,.line{break-inside:avoid}.scroll{overflow:visible}table{font-size:8.5pt}th,td{padding:5px 2px}.check{padding:10px}.line{padding:5px 0}.line b,.line span,.track{min-width:0}.new{break-before:page}}
+</style>
+    <main><header><b>Covered Call Ledger</b><span>Synthetic example · USD</span></header>
+    <h1>A loss of $55.00 after fees</h1>
+    <p class="lead">Selling calls brought in $500.00. Option cash came to $150.00 after buybacks, before fees. The shares contributed −$200.00.</p>
+    <h2>Follow the cash</h2>
+    <div class="line"><span>Calls sold</span><div class="track" aria-hidden="true"><i></i><i><em style="width:100.0000%"></em></i></div><b>$500.00</b></div><div class="line"><span>Calls bought back</span><div class="track" aria-hidden="true"><i><em style="width:70.0000%"></em></i><i></i></div><b>−$350.00</b></div><div class="line"><span>Stock result</span><div class="track" aria-hidden="true"><i><em style="width:40.0000%"></em></i><i></i></div><b>−$200.00</b></div><div class="line"><span>Dividends</span><div class="track" aria-hidden="true"><i></i><i></i></div><b>$0.00</b></div><div class="line"><span>Fees</span><div class="track" aria-hidden="true"><i><em style="width:1.0000%"></em></i><i></i></div><b>−$5.00</b></div>
+    <div class="line total"><span>Net cash</span><b>−$55.00</b></div>
+    <div class="check ">The statement total you entered, −$55.00, matches this ledger. Individual omissions can still offset.</div>
+    <p>Share purchases cost $5,000.00. Direct sales returned $0.00 and assignments returned $4,800.00. Every cycle ended with zero shares and zero open calls.</p>
+    <h2>Closed positions</h2><div class="scroll"><table><thead><tr><th scope="col">Cycle</th><th scope="col">Bought</th><th scope="col">Sold</th><th scope="col">Assigned</th><th scope="col">Stock</th><th scope="col">Calls</th><th scope="col">Fees</th><th scope="col">Net</th></tr></thead><tbody><tr><td>C1</td><td>100</td><td>0</td><td>100</td><td>−$200.00</td><td>$150.00</td><td>−$5.00</td><td>−$55.00</td></tr></tbody></table></div>
+    <small>1 cycles · First 20 shown. Counts refer to shares. Net includes dividends. See cycles.csv for all totals.</small>
+    <h2 class="new">Call matches</h2><div class="scroll"><table><thead><tr><th scope="col">Cycle</th><th scope="col">Rows</th><th scope="col">Strike</th><th scope="col">Expiry</th><th scope="col">Count</th><th scope="col">Action</th><th scope="col">Call cash</th></tr></thead><tbody><tr><td>C1</td><td>3 → 4</td><td>51.00</td><td>2025-05-16</td><td>1</td><td>CLOSE</td><td>−100.00</td></tr><tr><td>C1</td><td>5 → 6</td><td>48.00</td><td>2025-06-20</td><td>1</td><td>ASSIGN</td><td>250.00</td></tr></tbody></table></div>
+    <p>Each row connects a written call to the event that ended it. A roll closes the old call and opens another. During assignment, the call has no buyback and the stock sale uses the strike.</p>
+    <small>2 matches · First 20 shown. FIFO within a cycle, strike and expiry. Figures before fees. See calls.csv.</small>
+    <h2>Event trail</h2><div class="scroll"><table><thead><tr><th scope="col">Row</th><th scope="col">Cycle</th><th scope="col">Action</th><th scope="col">Cash</th><th scope="col">Fee</th><th scope="col">Net</th><th scope="col">Shares</th><th scope="col">Calls</th></tr></thead><tbody><tr><td>2</td><td>C1</td><td>BUY</td><td>−5000.00</td><td>−1.00</td><td>−5001.00</td><td>100</td><td>0</td></tr><tr><td>3</td><td>C1</td><td>WRITE</td><td>250.00</td><td>−1.00</td><td>249.00</td><td>100</td><td>1</td></tr><tr><td>4</td><td>C1</td><td>CLOSE</td><td>−350.00</td><td>−1.00</td><td>−351.00</td><td>100</td><td>0</td></tr><tr><td>5</td><td>C1</td><td>WRITE</td><td>250.00</td><td>−1.00</td><td>249.00</td><td>100</td><td>1</td></tr><tr><td>6</td><td>C1</td><td>ASSIGN</td><td>4800.00</td><td>−1.00</td><td>4799.00</td><td>0</td><td>0</td></tr></tbody></table></div>
+    <p>Cash is the amount before fees. Net is the change on this row. Shares and calls show the position remaining in that cycle. Cash during an open position does not measure its value.</p>
+    <small>5 events · First 20 shown. Spreadsheet rows include the header as row 1. See cashflows.csv for dates and running balances.</small>
+    <h2>Scope</h2><p>Completed USD stock and standard 100-share call cycles only. Assignment automatically sells shares at the strike. No adjusted contracts, puts, open positions, tax lots, corporate actions, financing or tax calculations. The ledger checks the rows supplied and cannot verify broker records. This is a record check, with no forecast or trade recommendation.</p>
+    <footer><b>Paper Strategies</b><span>Ledger v1.0 · Input checksum 123d0a88838a</span></footer>
+    </main></html>
