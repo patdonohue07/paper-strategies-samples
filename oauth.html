@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><title>Connecting…</title>
+<meta name="robots" content="noindex">
+<body style="background:#000;color:#eee;font:18px Inter,system-ui,sans-serif;padding:48px">
+<p id="m">Connecting your account to the Paper Strategies hub on this computer…</p>
+<script>
+// Relay for Instagram/TikTok sign-in: forwards the one-time code to the hub running on
+// this same computer (127.0.0.1). Nothing is stored or sent anywhere else.
+var q = location.search;
+if (/[?&]code=/.test(q)) { location.replace("http://127.0.0.1:8787/oauth/relay/callback" + q); }
+else { document.getElementById("m").textContent = "Sign-in was cancelled or failed. Go back to the hub and try again."; }
+</script>
