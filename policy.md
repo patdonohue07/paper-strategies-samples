@@ -5,7 +5,7 @@
 
 Covers every product sold at shop.donohuecapital.com by Second Print Homes, The Reset Receipt and Beyond the Premium.
 
-**Contact:** [pdonohue2183@gmail.com](mailto:pdonohue2183@gmail.com)
+**Contact:** [support@donohuecapital.com](mailto:support@donohuecapital.com)
 
 ## Products and delivery
 
